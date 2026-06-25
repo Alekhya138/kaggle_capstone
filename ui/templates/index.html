@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tiffin Mitra — Annapurna Tiffin Center</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-eyebrow">AGENTS FOR BUSINESS · KAGGLE CAPSTONE <span id="llmBadge" class="llm-badge">checking AI status…</span></div>
+    <h1>Tiffin <span class="accent">Mitra</span></h1>
+    <p class="hero-sub">An AI co-founder for <strong>Annapurna Tiffin Center</strong> — handles customer questions, writes your Instagram posts, and tells you exactly what offer to run next, and why.</p>
+  </header>
+
+  <section class="actions">
+    <button class="action-card" data-action="ask">
+      <span class="action-icon">🍽️</span>
+      <span class="action-label">Ask a question</span>
+      <span class="action-hint">menu, timings, delivery</span>
+    </button>
+    <button class="action-card" data-action="content">
+      <span class="action-icon">📣</span>
+      <span class="action-label">Get a post idea</span>
+      <span class="action-hint">Instagram / WhatsApp</span>
+    </button>
+    <button class="action-card" data-action="insight">
+      <span class="action-icon">📊</span>
+      <span class="action-label">Today's insight</span>
+      <span class="action-hint">sales summary</span>
+    </button>
+    <button class="action-card" data-action="offer">
+      <span class="action-icon">🏷️</span>
+      <span class="action-label">Suggest an offer</span>
+      <span class="action-hint">growth recommendation</span>
+    </button>
+  </section>
+
+  <section class="composer">
+    <input type="text" id="messageInput" placeholder="e.g. What's today's menu? / Pesarattu / How are sales doing?" autocomplete="off">
+    <button id="sendBtn">Send</button>
+  </section>
+  <div class="selected-action" id="selectedAction">No quick action selected — type your own message, or tap a card above.</div>
+
+  <section class="response-area" id="responseArea">
+    <div class="empty-state">
+      <p>Pick a quick action above, or type a question, to see Tiffin Mitra's multi-agent system in action.</p>
+    </div>
+  </section>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

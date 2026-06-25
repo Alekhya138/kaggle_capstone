@@ -1,0 +1,15 @@
+{
+  "business_id": "TIF001",
+  "menu": [
+    {"item": "Idli (4 pcs)", "price": 40, "category": "breakfast", "available": true},
+    {"item": "Dosa", "price": 50, "category": "breakfast", "available": true},
+    {"item": "Pesarattu", "price": 60, "category": "breakfast", "available": true},
+    {"item": "Vada (2 pcs)", "price": 30, "category": "breakfast", "available": true},
+    {"item": "Upma", "price": 35, "category": "breakfast", "available": true},
+    {"item": "Pulihora", "price": 50, "category": "lunch", "available": true},
+    {"item": "Veg Thali", "price": 90, "category": "lunch", "available": true},
+    {"item": "Curd Rice", "price": 45, "category": "lunch", "available": true},
+    {"item": "Chitranna", "price": 50, "category": "lunch", "available": true},
+    {"item": "Filter Coffee", "price": 15, "category": "beverage", "available": true}
+  ]
+}

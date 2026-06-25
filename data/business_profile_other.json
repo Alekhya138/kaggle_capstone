@@ -1,0 +1,19 @@
+{
+  "business_id": "TIF002",
+  "business_name": "Sri Krishna Snacks Corner",
+  "owner_name": "Ramesh Babu",
+  "location": "Tanuku, Andhra Pradesh",
+  "type": "Home-based Snacks Business",
+  "timings": {
+    "Monday": "8:00 AM - 8:00 PM",
+    "Tuesday": "8:00 AM - 8:00 PM",
+    "Wednesday": "8:00 AM - 8:00 PM",
+    "Thursday": "8:00 AM - 8:00 PM",
+    "Friday": "8:00 AM - 8:00 PM",
+    "Saturday": "8:00 AM - 8:00 PM",
+    "Sunday": "Closed"
+  },
+  "delivery_area": "Within 3 km of Tanuku town center",
+  "contact": "WhatsApp: +91-YYYYYYYYYY",
+  "payment_modes": ["Cash", "UPI"]
+}

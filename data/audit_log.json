@@ -1,0 +1,111 @@
+[
+  {
+    "timestamp": "2026-06-25T14:38:19.236780+00:00",
+    "tool": "get_business_info",
+    "args": {
+      "business_id": "TIF002"
+    },
+    "outcome": "REJECTED_OUT_OF_SCOPE"
+  },
+  {
+    "timestamp": "2026-06-25T14:38:20.826597+00:00",
+    "tool": "get_business_info",
+    "args": {
+      "business_id": "FAKE999"
+    },
+    "outcome": "REJECTED_INVALID_ID"
+  },
+  {
+    "timestamp": "2026-06-25T14:38:22.289019+00:00",
+    "tool": "get_sales_data",
+    "args": {
+      "business_id": "TIF001",
+      "days": -5
+    },
+    "outcome": "REJECTED_INVALID_INPUT"
+  },
+  {
+    "timestamp": "2026-06-25T14:38:25.038671+00:00",
+    "tool": "get_sales_data",
+    "args": {
+      "business_id": "TIF001",
+      "days": 14
+    },
+    "outcome": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-25T14:38:27.105407+00:00",
+    "tool": "get_customer_stats",
+    "args": {
+      "business_id": "TIF001"
+    },
+    "outcome": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-25T14:40:37.686483+00:00",
+    "tool": "get_menu",
+    "args": {
+      "business_id": "TIF001"
+    },
+    "outcome": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-25T14:41:19.985986+00:00",
+    "tool": "get_business_info",
+    "args": {
+      "business_id": "TIF001"
+    },
+    "outcome": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-25T14:42:20.564580+00:00",
+    "tool": "get_sales_data",
+    "args": {
+      "business_id": "TIF001",
+      "days": 14
+    },
+    "outcome": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-25T14:42:21.417353+00:00",
+    "tool": "get_customer_stats",
+    "args": {
+      "business_id": "TIF001"
+    },
+    "outcome": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-25T14:42:43.212097+00:00",
+    "tool": "get_sales_data",
+    "args": {
+      "business_id": "TIF001",
+      "days": 14
+    },
+    "outcome": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-25T14:42:44.034451+00:00",
+    "tool": "get_customer_stats",
+    "args": {
+      "business_id": "TIF001"
+    },
+    "outcome": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-25T14:42:56.605853+00:00",
+    "tool": "get_sales_data",
+    "args": {
+      "business_id": "TIF001",
+      "days": 14
+    },
+    "outcome": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-25T14:42:57.444328+00:00",
+    "tool": "get_customer_stats",
+    "args": {
+      "business_id": "TIF001"
+    },
+    "outcome": "SUCCESS"
+  }
+]

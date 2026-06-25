@@ -1,0 +1,19 @@
+{
+  "business_id": "TIF001",
+  "business_name": "Annapurna Tiffin Center",
+  "owner_name": "Lakshmi Devi",
+  "location": "Tadepalligudem, Andhra Pradesh",
+  "type": "Home-based Tiffin Center",
+  "timings": {
+    "Monday": "7:00 AM - 9:00 PM",
+    "Tuesday": "7:00 AM - 9:00 PM",
+    "Wednesday": "7:00 AM - 9:00 PM",
+    "Thursday": "7:00 AM - 9:00 PM",
+    "Friday": "7:00 AM - 9:00 PM",
+    "Saturday": "7:00 AM - 9:00 PM",
+    "Sunday": "7:00 AM - 1:00 PM"
+  },
+  "delivery_area": "Within 5 km of Tadepalligudem town center",
+  "contact": "WhatsApp: +91-XXXXXXXXXX",
+  "payment_modes": ["Cash", "UPI", "GPay"]
+}
